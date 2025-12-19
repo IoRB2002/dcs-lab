@@ -2,6 +2,7 @@ package DCS_FuzzyLab.RoomHeatingSystem;
 
 import java.io.FileNotFoundException;
 import java.util.ArrayList;
+
 import Components.Activation;
 import Components.Condition;
 import Components.GuardMapping;
@@ -29,7 +30,7 @@ public class RTC {
 	pn.PetriNetName = "RTC";
 	pn.NetworkPort = 1082;
 	
-	pn.SetInputFile("D:\\PetriInputData\\RTC.txt"); 
+	pn.SetInputFile("C:\\PetriInputData\\RTC.txt"); 
 	
 	
 	FLRS reader = new FLRS(new FV(FZ.NL), new FV(FZ.NM), new FV(FZ.ZR), new FV(FZ.PM), new FV(FZ.PL), 

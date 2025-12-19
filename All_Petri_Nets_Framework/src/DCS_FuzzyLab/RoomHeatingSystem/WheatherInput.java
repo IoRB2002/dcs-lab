@@ -8,13 +8,13 @@ import java.nio.file.Files;
 //For testing the PI controller alone
 public class WheatherInput {
 	public static void main(String[] args) throws InterruptedException, IOException {
-		File plant = new File("D:\\PetriInputData\\OutsideTemp.txt");
+		File plant = new File("C:\\PetriInputData\\OutsideTemp.txt");
 		Files.deleteIfExists(plant.toPath());
 
-		File RTC = new File("D:\\PetriInputData\\RTC.txt");
+		File RTC = new File("C:\\PetriInputData\\RTC.txt");
 		Files.deleteIfExists(RTC.toPath());
 
-		File HTC = new File("D:\\PetriInputData\\HTC.txt");
+		File HTC = new File("C:\\PetriInputData\\HTC.txt");
 		Files.deleteIfExists(HTC.toPath());
 
 		// Scenarios:
@@ -38,7 +38,7 @@ public class WheatherInput {
 		FileWriter fwRTC = new FileWriter(RTC.getPath());
 		FileWriter fwHTC = new FileWriter(HTC.getPath());
 
-		for (int i = 0; i < winterDay.length; i++) {
+		for (int i = 0; i < extermeEvening.length; i++) {
 			fwPlant.write("v1:" + winterDay[i] + "F\n");
 			fwRTC.write("P1:" + roomReference + "F\n");
 			fwHTC.write("P1:" + waterReference + "F\n");

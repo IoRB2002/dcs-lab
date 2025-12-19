@@ -2,6 +2,7 @@ package DCS_FuzzyLab.OETPN_C;
 
 import java.io.FileNotFoundException;
 import java.util.ArrayList;
+
 import Components.Activation;
 import Components.Condition;
 import Components.GuardMapping;
@@ -13,7 +14,6 @@ import DataObjects.DataTransfer;
 import DataOnly.FLRS;
 import DataOnly.FV;
 import DataOnly.Fuzzy;
-import DataOnly.FuzzyVector;
 import DataOnly.PlaceNameWithWeight;
 import DataOnly.TransferOperation;
 import Enumerations.FZ;

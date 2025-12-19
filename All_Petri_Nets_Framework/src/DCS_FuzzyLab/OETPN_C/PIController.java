@@ -2,6 +2,7 @@ package DCS_FuzzyLab.OETPN_C;
 
 import java.io.FileNotFoundException;
 import java.util.ArrayList;
+
 import Components.Activation;
 import Components.Condition;
 import Components.GuardMapping;
@@ -13,7 +14,6 @@ import DataObjects.DataTransfer;
 import DataOnly.FLRS;
 import DataOnly.FV;
 import DataOnly.Fuzzy;
-import DataOnly.FuzzyVector;
 import DataOnly.PlaceNameWithWeight;
 import DataOnly.TransferOperation;
 import Enumerations.FZ;
@@ -233,8 +233,8 @@ public class PIController {
 			grdT3.condition = T3Ct1;
 
 			ArrayList<PlaceNameWithWeight> input3 = new ArrayList<>();
-			input3.add(new PlaceNameWithWeight("P5", 0.8F));
-			input3.add(new PlaceNameWithWeight("P7", 0.2F));
+			input3.add(new PlaceNameWithWeight("P5", 1F)); //we increased P5 for P
+			input3.add(new PlaceNameWithWeight("P7", 0.03F)); //we lowered P7 for I
 
 			
 			ArrayList<String> Output3 = new ArrayList<>();
